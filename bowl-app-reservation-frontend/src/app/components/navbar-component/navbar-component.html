@@ -1,5 +1,20 @@
 <div class="navbar">
-    <div class="title" (click)="navigateToHomePage()">
+    <div class="title" (click)="navigateToPage('home')">
         Bowl-App
     </div>
+    <div class="links-container">
+        <div (click)="navigateToPage('lanes')">
+            Lanes
+        </div>
+        <div (click)="navigateToPage('admin')">
+            Admin
+        </div>
+        <div (click)="navigateToPage('reservations')">
+            Reservations
+        </div>
+        <div class="sign-in" (click)="navigateToPage('sign-in')">
+            sign in !
+        </div>
+    </div>
+    
 </div>

@@ -7,6 +7,7 @@ import { Component } from '@angular/core';
   styleUrl: './navbar-component.scss'
 })
 export class NavbarComponent {
-  navigateToHomePage(): void {
+  navigateToPage(pageName: string): void {
+    
   }
 }

@@ -1,9 +1,39 @@
 .navbar {
-    background-color: #DD0303;
-    color: (#FEF3E2);
+    background-color: #102E50;
+    color: (#ffffff);
     padding: 0.5rem;
-    padding-left: 3rem;
-    font-size: 3rem;
-    font-family: 'LogoFont';
+}
 
+.title {
+    padding-left: 3rem;
+    font-size: 2rem;
+    font-family: 'LogoFont';
+}
+
+.title,.sign-in:hover {
+    cursor: pointer;
+}
+
+.sign-in {
+    margin-right: 1.5rem;
+    padding: 0.8em 1.6em;
+    font-size: 1em;
+    color: black;
+    background-color: white;
+    border-radius: 2em;
+}
+
+.sign-in:hover {
+    background-color: #ebebeb;
+}
+
+.links-container {
+    width: 30rem;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.links-container div {
+    cursor: pointer;
 }
