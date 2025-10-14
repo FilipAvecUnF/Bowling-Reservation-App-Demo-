@@ -34,6 +34,9 @@
     align-items: center;
 }
 
-.links-container div {
+.links-container a {
     cursor: pointer;
+}
+.links-container a:hover {
+    text-decoration: underline;
 }
